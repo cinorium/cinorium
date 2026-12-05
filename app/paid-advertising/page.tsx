@@ -41,7 +41,7 @@ import PaidFaq from "./PaidFaq";
 import { paidFaqs } from "./paid-faq-data";
 
 export const metadata: Metadata = {
-  title: "Paid Advertising & Customer Acquisition | Cinorium",
+  title: "Paid Advertising & Customer Acquisition",
   description:
     "Strategic paid advertising and customer acquisition to help businesses reach relevant audiences, improve campaign performance and support measurable growth.",
   alternates: {

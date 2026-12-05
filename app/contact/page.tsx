@@ -12,7 +12,7 @@ import { Card } from "@/components/ui/card";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact | Discuss Your Marketing & Growth Project",
+  title: "Discuss Your Marketing & Growth Project",
   description:
     "Contact Cinorium to discuss customer acquisition strategy, search visibility (SEO/AEO), high-performance web development, and digital marketing growth.",
   alternates: {

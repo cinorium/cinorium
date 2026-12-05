@@ -15,7 +15,7 @@ import {
 import FinalCta from "@/components/FinalCta";
 
 export const metadata: Metadata = {
-  title: "About Cinorium | Digital Marketing & Growth Agency",
+  title: "About | Digital Marketing & Growth Agency",
   description:
     "Discover Cinorium, a digital marketing and growth agency connecting business-first strategy, search visibility, content, customer acquisition and technical foundations.",
   alternates: {
