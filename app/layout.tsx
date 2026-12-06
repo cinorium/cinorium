@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Sora, Modak } from "next/font/google";
 import dynamic from "next/dynamic";
+import Script from "next/script";
 import "./globals.css";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import IconSprite from "@/components/ui/IconSprite";
 import { cn } from "@/lib/utils";
 import SignalsTracker from "@/components/signals/SignalsTracker";
 
@@ -14,7 +16,10 @@ const SignalsCaptureModal = dynamic(
 
 const siteUrl = "https://www.cinorium.com";
 const siteName = "Cinorium";
-// const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_ID || "G-CM37CKLDL4"; // temporarily disabled
+const GA_MEASUREMENT_ID =
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ||
+  process.env.NEXT_PUBLIC_GA_ID ||
+  "G-CM37CKLDL4";
 const personId = `${siteUrl}/#person`;
 const organizationId = `${siteUrl}/#organization`;
 const websiteId = `${siteUrl}/#website`;
@@ -205,8 +210,26 @@ export default function RootLayout({
         {/* <SpeedInsights /> */}
         {/* <Analytics /> */}
 
-        {/* Google Analytics 4 — temporarily disabled */}
-        {/* <Script src="https://www.googletagmanager.com/gtag/..." strategy="afterInteractive" /> */}
+        {/* Google Analytics 4 */}
+        {GA_MEASUREMENT_ID && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics-init" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${GA_MEASUREMENT_ID}');
+              `}
+            </Script>
+          </>
+        )}
+
+        {/* Shared SVG symbol sprite for repeated icons */}
+        <IconSprite />
 
         {/* Cinorium Signals: First-Party Behaviour & Contextual Capture */}
         <SignalsTracker />
