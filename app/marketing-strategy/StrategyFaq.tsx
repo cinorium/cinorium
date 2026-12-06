@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { MoveDown, MoveRight } from "lucide-react";
+import { MoveDown, MoveRight } from "@/components/ui/icons";
 import { strategyFaqs } from "./strategy-faq-data";
 
 export default function StrategyFaq() {

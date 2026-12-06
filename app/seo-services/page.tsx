@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  ArrowRight,
   Search,
   FileSearch,
   FileText,
@@ -10,7 +9,6 @@ import {
   AlertTriangle,
   MessageSquareX,
   RefreshCw,
-  CheckCircle2,
   Code2,
   ShieldCheck,
   Target,
@@ -18,8 +16,9 @@ import {
   TrendingUp,
   Sparkles,
 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardHeader,
@@ -313,25 +312,27 @@ export default function SeoServicesPage() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-            <Link href="/contact">
-              <Button
-                variant="secondary"
-                size="lg"
-                className="w-full sm:w-auto gap-2"
-              >
-                <span>Discuss Your SEO Project</span>
-                <ArrowRight className="h-4 w-4 text-[#0b131e]" />
-              </Button>
+            <Link
+              href="/contact"
+              className={buttonVariants({
+                variant: "secondary",
+                size: "lg",
+                className: "w-full sm:w-auto gap-2",
+              })}
+            >
+              <span>Discuss Your SEO Project</span>
+              <ArrowRight className="h-4 w-4 text-[#0b131e]" />
             </Link>
 
-            <Link href="#core-seo-services">
-              <Button
-                variant="slateOutline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                <span>Explore SEO Capabilities</span>
-              </Button>
+            <Link
+              href="#core-seo-services"
+              className={buttonVariants({
+                variant: "slateOutline",
+                size: "lg",
+                className: "w-full sm:w-auto",
+              })}
+            >
+              <span>Explore SEO Capabilities</span>
             </Link>
           </div>
         </div>
@@ -454,15 +455,16 @@ export default function SeoServicesPage() {
                   </CardContent>
 
                   <CardFooter className="p-0 border-t border-gray-100 pt-4 mt-auto">
-                    <Link href="/contact" className="w-full">
-                      <Button
-                        variant="slateOutline"
-                        size="sm"
-                        className="w-full gap-2"
-                      >
-                        <span>Inquire About This Service</span>
-                        <ArrowRight className="h-3.5 w-3.5" />
-                      </Button>
+                    <Link
+                      href="/contact"
+                      className={buttonVariants({
+                        variant: "slateOutline",
+                        size: "sm",
+                        className: "w-full gap-2",
+                      })}
+                    >
+                      <span>Inquire About This Service</span>
+                      <ArrowRight className="h-3.5 w-3.5" />
                     </Link>
                   </CardFooter>
                 </Card>
@@ -689,11 +691,16 @@ export default function SeoServicesPage() {
                 the project's requirements and conditions.
               </p>
             </div>
-            <Link href="/web-development" className="shrink-0">
-              <Button variant="default" size="default" className="gap-2">
-                <span>Explore Web Development</span>
-                <ArrowRight className="h-4 w-4 text-[#ffb703]" />
-              </Button>
+            <Link
+              href="/web-development"
+              className={buttonVariants({
+                variant: "default",
+                size: "default",
+                className: "shrink-0 gap-2",
+              })}
+            >
+              <span>Explore Web Development</span>
+              <ArrowRight className="h-4 w-4 text-[#ffb703]" />
             </Link>
           </div>
         </div>
@@ -785,12 +792,14 @@ export default function SeoServicesPage() {
           </div>
           <Link
             href="/journal/website-development-search-visibility-conversions"
-            className="shrink-0"
+            className={buttonVariants({
+              variant: "default",
+              size: "default",
+              className: "shrink-0 gap-2",
+            })}
           >
-            <Button variant="default" size="default" className="gap-2">
-              <span>Read Guide</span>
-              <ArrowRight className="h-4 w-4 text-[#ffb703]" />
-            </Button>
+            <span>Read Guide</span>
+            <ArrowRight className="h-4 w-4 text-[#ffb703]" />
           </Link>
         </div>
       </section>

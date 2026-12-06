@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, MoveRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, MoveRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
 
 const capabilities = [

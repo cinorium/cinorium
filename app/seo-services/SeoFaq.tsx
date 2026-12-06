@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { MoveDown, MoveRight } from "lucide-react";
+import { MoveDown, MoveRight } from "@/components/ui/icons";
 
 interface FaqItem {
   id: string;

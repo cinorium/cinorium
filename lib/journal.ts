@@ -94,6 +94,8 @@ export interface Article extends ArticleFrontmatter {
   content: string;
 }
 
+export type ArticleSummary = Omit<Article, "content">;
+
 export interface TocItem {
   id: string;
   title: string;
@@ -281,6 +283,25 @@ export async function getPublishedArticles(): Promise<Article[]> {
 }
 
 /**
+ * Strips raw MDX body from an article for listing/card serialization.
+ */
+export function toArticleSummary(article: Article): ArticleSummary {
+  const { content, ...summary } = article;
+  void content;
+  return summary;
+}
+
+/**
+ * Retrieves only published articles without raw MDX bodies, sorted by date descending.
+ * Prevents serializing full article content across client component boundaries.
+ */
+export async function getPublishedArticleSummaries(): Promise<ArticleSummary[]> {
+  const published = await getPublishedArticles();
+
+  return published.map(toArticleSummary);
+}
+
+/**
  * Retrieves a single published article by its slug.
  * Returns null if the article does not exist or is unpublished.
  */
@@ -305,6 +326,15 @@ export async function getFeaturedArticle(): Promise<Article | null> {
   const published = await getPublishedArticles();
 
   return published.find((article) => article.featured) || published[0] || null;
+}
+
+/**
+ * Retrieves the primary featured published article summary, if any.
+ */
+export async function getFeaturedArticleSummary(): Promise<ArticleSummary | null> {
+  const featured = await getFeaturedArticle();
+
+  return featured ? toArticleSummary(featured) : null;
 }
 
 /**
@@ -333,6 +363,19 @@ export async function getRelatedArticles(
   }
 
   return filtered.slice(0, limit);
+}
+
+/**
+ * Retrieves related published article summaries without raw MDX bodies.
+ */
+export async function getRelatedArticleSummaries(
+  currentSlug: string,
+  category: string,
+  limit = 2,
+): Promise<ArticleSummary[]> {
+  const related = await getRelatedArticles(currentSlug, category, limit);
+
+  return related.map(toArticleSummary);
 }
 
 /**

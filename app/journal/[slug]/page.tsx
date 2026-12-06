@@ -5,18 +5,18 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import {
   ArrowLeft,
-  ArrowRight,
   Calendar,
   Clock,
   User,
   ChevronRight,
   Sparkles,
 } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
 
 import {
   getArticleBySlug,
   getPublishedArticles,
-  getRelatedArticles,
+  getRelatedArticleSummaries,
   extractTableOfContents,
 } from "@/lib/journal";
 import { mdxComponents } from "@/components/journal/MdxComponents";
@@ -24,7 +24,7 @@ import TableOfContents from "@/components/journal/TableOfContents";
 import ArticleCard from "@/components/journal/ArticleCard";
 import ArticleImage from "@/components/journal/ArticleImage";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import FinalCta from "@/components/FinalCta";
 
 /** Fallback OG image served from /public when no article image is set. */
@@ -113,7 +113,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     notFound();
   }
 
-  const relatedArticles = await getRelatedArticles(article.slug, article.category, 2);
+  const relatedArticles = await getRelatedArticleSummaries(article.slug, article.category, 2);
   const tocItems = extractTableOfContents(article.content);
 
   const formattedDate = new Date(article.date).toLocaleDateString("en-US", {
@@ -329,14 +329,17 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                       Let&apos;s evaluate your current website structure, technical SEO signals, and content foundation to determine a clear growth roadmap.
                     </p>
                   </div>
-                  <div className="shrink-0">
-                    <Link href="/contact">
-                      <Button variant="default" size="default" className="gap-2">
-                        <span>Discuss Your Project</span>
-                        <ArrowRight className="h-4 w-4 text-[#ffb703]" />
-                      </Button>
-                    </Link>
-                  </div>
+                  <Link
+                    href="/contact"
+                    className={buttonVariants({
+                      variant: "default",
+                      size: "default",
+                      className: "shrink-0 gap-2",
+                    })}
+                  >
+                    <span>Discuss Your Project</span>
+                    <ArrowRight className="h-4 w-4 text-[#ffb703]" />
+                  </Link>
                 </div>
               </div>
 

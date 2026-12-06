@@ -2,11 +2,10 @@ import type { Metadata } from "next";
 import {
   Mail,
   MessageCircle,
-  ArrowRight,
   ShieldCheck,
   Clock,
-  CheckCircle2,
 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import ContactForm from "./ContactForm";

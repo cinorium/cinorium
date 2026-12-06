@@ -2,19 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import {
-  ArrowRight,
   Code2,
   Layers,
-  CheckCircle2,
   RefreshCw,
   ShoppingBag,
   ShieldCheck,
   AlertTriangle,
   Compass,
 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 
 import {
   Card,
@@ -253,25 +252,27 @@ export default function WebDevelopmentPage() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-            <Link href="/contact">
-              <Button
-                variant="secondary"
-                size="lg"
-                className="w-full sm:w-auto gap-2"
-              >
-                <span>Discuss Your Project</span>
-                <ArrowRight className="h-4 w-4 text-[#0b131e]" />
-              </Button>
+            <Link
+              href="/contact"
+              className={buttonVariants({
+                variant: "secondary",
+                size: "lg",
+                className: "w-full sm:w-auto gap-2",
+              })}
+            >
+              <span>Discuss Your Project</span>
+              <ArrowRight className="h-4 w-4 text-[#0b131e]" />
             </Link>
 
-            <Link href="#core-services">
-              <Button
-                variant="slateOutline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                <span>Explore Our Capabilities</span>
-              </Button>
+            <Link
+              href="#core-services"
+              className={buttonVariants({
+                variant: "slateOutline",
+                size: "lg",
+                className: "w-full sm:w-auto",
+              })}
+            >
+              <span>Explore Our Capabilities</span>
             </Link>
           </div>
         </div>
@@ -543,12 +544,14 @@ export default function WebDevelopmentPage() {
           </div>
           <Link
             href="/journal/website-development-search-visibility-conversions"
-            className="shrink-0"
+            className={buttonVariants({
+              variant: "default",
+              size: "default",
+              className: "shrink-0 gap-2",
+            })}
           >
-            <Button variant="default" size="default" className="gap-2">
-              <span>Read Investigation</span>
-              <ArrowRight className="h-4 w-4 text-[#ffb703]" />
-            </Button>
+            <span>Read Investigation</span>
+            <ArrowRight className="h-4 w-4 text-[#ffb703]" />
           </Link>
         </div>
       </section>

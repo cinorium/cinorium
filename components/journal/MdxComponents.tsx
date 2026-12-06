@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { Download, FileText, MoveDown } from "lucide-react";
+import { Download } from "lucide-react";
+import { MoveDown } from "@/components/ui/icons";
 import { slugifyHeading } from "@/lib/journal";
 import { FaqAccordion, FaqItem } from "./ArticleFaq";
 

@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   ChevronDown,
-  ArrowRight,
   House,
   Layers,
   UserRound,
@@ -14,7 +13,8 @@ import {
 } from "lucide-react";
 
 import CinoriumLogo from "@/components/CinoriumLogo";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { ArrowRight } from "@/components/ui/icons";
 
 const primaryServices = [
   { name: "Services Overview", href: "/services" },
@@ -235,15 +235,16 @@ export default function Header() {
 
           {/* Desktop CTA */}
           <div className="hidden md:flex">
-            <Link href="/contact">
-              <Button
-                variant="secondary"
-                size="sm"
-                className="gap-1.5 rounded-full px-4 text-xs font-semibold"
-              >
-                Discuss Your Project
-                <ArrowRight className="h-3.5 w-3.5 text-[#0b131e]" />
-              </Button>
+            <Link
+              href="/contact"
+              className={buttonVariants({
+                variant: "secondary",
+                size: "sm",
+                className: "gap-1.5 rounded-full px-4 text-xs font-semibold",
+              })}
+            >
+              Discuss Your Project
+              <ArrowRight className="h-3.5 w-3.5 text-[#0b131e]" />
             </Link>
           </div>
         </div>

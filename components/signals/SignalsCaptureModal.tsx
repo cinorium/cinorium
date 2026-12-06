@@ -5,12 +5,11 @@ import { usePathname } from "next/navigation";
 import {
   X,
   Sparkles,
-  ArrowRight,
-  CheckCircle2,
   AlertCircle,
   Loader2,
   ShieldCheck,
 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 import { SignalCampaign } from "@/lib/signals/types";
 import { getOrCreateSessionToken } from "./SignalsTracker";
 
