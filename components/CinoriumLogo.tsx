@@ -83,8 +83,13 @@ export default function CinoriumLogo({
   }
 
   return (
-    <div className={cn("inline-flex items-center", className)}>
-      {imageElement}
-    </div>
+    <Image
+      src={logoSrc}
+      alt="Cinorium — Built for Visibility. Designed for Growth."
+      width={dimensions.width}
+      height={dimensions.height}
+      priority={priority}
+      className={cn("select-none object-contain", dimensions.className, className)}
+    />
   );
 }

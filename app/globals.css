@@ -164,6 +164,16 @@
     cursor: pointer;
   }
 }
+
+@layer components {
+  .svg-icon {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
 html {
   scroll-behavior: smooth;
 }

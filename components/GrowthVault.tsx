@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, Clock } from "lucide-react";
+import { Clock } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
 
 import {
   Card,
@@ -9,10 +10,10 @@ import {
   CardFooter,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { getPublishedArticles } from "@/lib/journal";
+import { getPublishedArticleSummaries } from "@/lib/journal";
 
 export default async function GrowthVault() {
-  const publishedArticles = await getPublishedArticles();
+  const publishedArticles = await getPublishedArticleSummaries();
   const displayArticles = publishedArticles.slice(0, 3);
 
   return (

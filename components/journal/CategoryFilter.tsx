@@ -2,11 +2,11 @@
 
 import { useState, useMemo } from "react";
 import { Search, X, FolderX } from "lucide-react";
-import type { Article } from "@/lib/journal";
+import type { ArticleSummary } from "@/lib/journal";
 import ArticleCard from "./ArticleCard";
 
 interface CategoryFilterProps {
-  articles: Article[];
+  articles: ArticleSummary[];
   categories: string[];
 }
 

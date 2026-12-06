@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
 
 export default function FinalCta() {

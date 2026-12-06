@@ -3,9 +3,9 @@ import {
   Gauge,
   ShieldCheck,
   MousePointerClick,
-  ArrowRight,
   ExternalLink,
 } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
 import {
   Card,
   CardHeader,

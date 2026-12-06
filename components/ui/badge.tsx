@@ -71,7 +71,6 @@ function Badge({
 }: BadgeProps) {
   return (
     <div
-      data-slot="badge"
       className={cn(badgeVariants({ variant, size }), className)}
       {...props}
     >
@@ -87,7 +86,7 @@ function Badge({
           aria-hidden="true"
         />
       )}
-      <span>{children}</span>
+      {children}
     </div>
   );
 }

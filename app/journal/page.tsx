@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import {
-  getPublishedArticles,
+  getPublishedArticleSummaries,
   getCategories,
-  getFeaturedArticle,
+  getFeaturedArticleSummary,
 } from "@/lib/journal";
 import ArticleCard from "@/components/journal/ArticleCard";
 import CategoryFilter from "@/components/journal/CategoryFilter";
@@ -62,9 +62,9 @@ const jsonLd = {
 };
 
 export default async function JournalPage() {
-  const publishedArticles = await getPublishedArticles();
+  const publishedArticles = await getPublishedArticleSummaries();
   const categories = await getCategories();
-  const featuredArticle = await getFeaturedArticle();
+  const featuredArticle = await getFeaturedArticleSummary();
 
   return (
     <div className="w-full">

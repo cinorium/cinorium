@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  ArrowRight,
   MessageSquare,
   Share2,
   TrendingUp,
@@ -9,7 +8,6 @@ import {
   Sparkles,
   Layers,
   Search,
-  CheckCircle2,
   FileText,
   Video,
   Radio,
@@ -24,8 +22,9 @@ import {
   HelpCircle,
   Compass,
 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardHeader,
@@ -427,25 +426,27 @@ export default function ContentMarketingPage() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto">
-              <Link href="/contact" className="w-full sm:w-auto">
-                <Button
-                  variant="accent"
-                  size="lg"
-                  className="w-full sm:w-auto font-semibold gap-2 shadow-sm"
-                >
-                  <span>Discuss Your Content Strategy</span>
-                  <ArrowRight className="h-4 w-4" />
-                </Button>
+              <Link
+                href="/contact"
+                className={buttonVariants({
+                  variant: "accent",
+                  size: "lg",
+                  className: "w-full sm:w-auto font-semibold gap-2 shadow-sm",
+                })}
+              >
+                <span>Discuss Your Content Strategy</span>
+                <ArrowRight className="h-4 w-4" />
               </Link>
 
-              <Link href="#approach" className="w-full sm:w-auto">
-                <Button
-                  variant="outline"
-                  size="lg"
-                  className="w-full sm:w-auto border-black/20 text-gray-900 hover:bg-black/5"
-                >
-                  Explore Our Approach
-                </Button>
+              <Link
+                href="#approach"
+                className={buttonVariants({
+                  variant: "outline",
+                  size: "lg",
+                  className: "w-full sm:w-auto border-black/20 text-gray-900 hover:bg-black/5",
+                })}
+              >
+                Explore Our Approach
               </Link>
             </div>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { MoveDown } from "lucide-react";
+import { MoveDown } from "@/components/ui/icons";
 
 interface FaqAccordionProps {
   children: React.ReactNode;

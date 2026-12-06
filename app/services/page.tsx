@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardHeader,
@@ -343,24 +343,26 @@ export default function ServicesPage() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
-            <Link href="/contact" className="w-full sm:w-auto">
-              <Button
-                variant="secondary"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Discuss Your Project
-              </Button>
+            <Link
+              href="/contact"
+              className={buttonVariants({
+                variant: "secondary",
+                size: "lg",
+                className: "w-full sm:w-auto",
+              })}
+            >
+              Discuss Your Project
             </Link>
 
-            <Link href="#primary-services" className="w-full sm:w-auto">
-              <Button
-                variant="slateOutline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Explore Our Services
-              </Button>
+            <Link
+              href="#primary-services"
+              className={buttonVariants({
+                variant: "slateOutline",
+                size: "lg",
+                className: "w-full sm:w-auto",
+              })}
+            >
+              Explore Our Services
             </Link>
           </div>
         </div>
@@ -532,15 +534,13 @@ export default function ServicesPage() {
                 <div className="pt-1">
                   <Link
                     href={service.actionHref}
-                    className="inline-block w-full sm:w-auto"
+                    className={buttonVariants({
+                      variant: "default",
+                      size: "default",
+                      className: "w-full sm:w-auto",
+                    })}
                   >
-                    <Button
-                      variant="default"
-                      size="default"
-                      className="w-full sm:w-auto"
-                    >
-                      {service.actionText}
-                    </Button>
+                    {service.actionText}
                   </Link>
                 </div>
               </article>
@@ -630,14 +630,15 @@ export default function ServicesPage() {
                 </CardContent>
 
                 <CardFooter className="p-0 border-t border-[#0b131e]/5 pt-5 sm:pt-6 mt-auto">
-                  <Link href={capability.actionHref} className="w-full">
-                    <Button
-                      variant="slateOutline"
-                      size="default"
-                      className="w-full"
-                    >
-                      {capability.actionText}
-                    </Button>
+                  <Link
+                    href={capability.actionHref}
+                    className={buttonVariants({
+                      variant: "slateOutline",
+                      size: "default",
+                      className: "w-full",
+                    })}
+                  >
+                    {capability.actionText}
                   </Link>
                 </CardFooter>
               </Card>
@@ -717,15 +718,13 @@ export default function ServicesPage() {
 
           <Link
             href="/journal/website-development-search-visibility-conversions"
-            className="w-full md:w-auto shrink-0"
+            className={buttonVariants({
+              variant: "default",
+              size: "default",
+              className: "w-full md:w-auto shrink-0",
+            })}
           >
-            <Button
-              variant="default"
-              size="default"
-              className="w-full md:w-auto"
-            >
-              Read the Article
-            </Button>
+            Read the Article
           </Link>
         </div>
       </section>

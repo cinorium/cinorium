@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, Calendar, Clock, BookOpen } from "lucide-react";
-import type { Article } from "@/lib/journal";
+import { Calendar, Clock, BookOpen } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
+import type { ArticleSummary } from "@/lib/journal";
 import { ArticleCardImage } from "@/components/journal/ArticleImage";
 
 interface ArticleCardProps {
-  article: Article;
+  article: ArticleSummary;
   featured?: boolean;
 }
 

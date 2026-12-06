@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  ArrowRight,
   Compass,
   Target,
   BarChart3,
@@ -11,7 +10,6 @@ import {
   AlertTriangle,
   TrendingDown,
   Split,
-  CheckCircle2,
   HelpCircle,
   FileText,
   PieChart,
@@ -23,8 +21,9 @@ import {
   ShoppingBag,
   Code2,
 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardHeader,
@@ -342,25 +341,27 @@ export default function MarketingStrategyPage() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto">
-              <Link href="/contact" className="w-full sm:w-auto">
-                <Button
-                  variant="accent"
-                  size="lg"
-                  className="w-full sm:w-auto font-semibold gap-2 shadow-sm"
-                >
-                  <span>Discuss Your Marketing Strategy</span>
-                  <ArrowRight className="h-4 w-4" />
-                </Button>
+              <Link
+                href="/contact"
+                className={buttonVariants({
+                  variant: "accent",
+                  size: "lg",
+                  className: "w-full sm:w-auto font-semibold gap-2 shadow-sm",
+                })}
+              >
+                <span>Discuss Your Marketing Strategy</span>
+                <ArrowRight className="h-4 w-4" />
               </Link>
 
-              <Link href="#framework" className="w-full sm:w-auto">
-                <Button
-                  variant="outline"
-                  size="lg"
-                  className="w-full sm:w-auto border-black/20 text-gray-900 hover:bg-black/5"
-                >
-                  Explore Our Framework
-                </Button>
+              <Link
+                href="#framework"
+                className={buttonVariants({
+                  variant: "outline",
+                  size: "lg",
+                  className: "w-full sm:w-auto border-black/20 text-gray-900 hover:bg-black/5",
+                })}
+              >
+                Explore Our Framework
               </Link>
             </div>
 

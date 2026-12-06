@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
 
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardHeader,
@@ -233,25 +233,27 @@ export default function AboutPage() {
           </p>
 
           <div className="flex flex-col items-stretch gap-4 sm:flex-row sm:items-center">
-            <Link href="/contact">
-              <Button
-                variant="secondary"
-                size="lg"
-                className="w-full gap-2 sm:w-auto"
-              >
-                <span>Discuss Your Goals</span>
-                <ArrowRight className="h-4 w-4 text-[#0b131e]" />
-              </Button>
+            <Link
+              href="/contact"
+              className={buttonVariants({
+                variant: "secondary",
+                size: "lg",
+                className: "w-full gap-2 sm:w-auto",
+              })}
+            >
+              <span>Discuss Your Goals</span>
+              <ArrowRight className="h-4 w-4 text-[#0b131e]" />
             </Link>
 
-            <Link href="/services">
-              <Button
-                variant="slateOutline"
-                size="lg"
-                className="w-full sm:w-auto"
-              >
-                Explore Our Services
-              </Button>
+            <Link
+              href="/services"
+              className={buttonVariants({
+                variant: "slateOutline",
+                size: "lg",
+                className: "w-full sm:w-auto",
+              })}
+            >
+              Explore Our Services
             </Link>
           </div>
         </div>
@@ -381,11 +383,9 @@ export default function AboutPage() {
                     </Badge>
                   </div>
 
-                  <div className="grid grid-rows-[1fr] items-start">
-                    <CardTitle className="font-heading text-xl font-bold text-[#0b131e] sm:text-2xl">
-                      {item.title}
-                    </CardTitle>
-                  </div>
+                  <CardTitle className="font-heading text-xl font-bold text-[#0b131e] sm:text-2xl">
+                    {item.title}
+                  </CardTitle>
 
                   <CardDescription className="mt-3 text-sm font-light leading-relaxed text-gray-600">
                     {item.description}
@@ -447,15 +447,16 @@ export default function AboutPage() {
                 </p>
               </div>
 
-              <Link href="/web-development" className="shrink-0">
-                <Button
-                  variant="secondary"
-                  size="lg"
-                  className="w-full gap-2 md:w-auto"
-                >
-                  Explore Web Engineering
-                  <ArrowRight className="h-4 w-4" />
-                </Button>
+              <Link
+                href="/web-development"
+                className={buttonVariants({
+                  variant: "secondary",
+                  size: "lg",
+                  className: "w-full shrink-0 gap-2 md:w-auto",
+                })}
+              >
+                Explore Web Engineering
+                <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
