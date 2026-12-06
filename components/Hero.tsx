@@ -3,10 +3,9 @@ import { ArrowRight, MoveRight, CheckCircle2 } from "@/components/ui/icons";
 import { Badge } from "@/components/ui/badge";
 
 const capabilities = [
-  "Digital Marketing Strategy",
-  "Search Visibility & SEO",
-  "Content & Audience Engagement",
-  "E-commerce & Growth Systems",
+  "Search relevance",
+  "Business clarity",
+  "Brand positioning",
 ];
 
 export default function Hero() {
@@ -17,18 +16,17 @@ export default function Hero() {
     >
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center">
         <Badge variant="default" dot="amber" size="lg" className="mb-4 sm:mb-6">
-          Digital Marketing Agency
+          STRATEGY-LED DIGITAL GROWTH
         </Badge>
 
         <h1 className="mb-4 font-heading text-[32px] font-bold leading-[1.12] tracking-tight text-[#0b131e] sm:mb-6 sm:text-5xl md:text-6xl lg:text-7xl">
-          <span className="block">Built for Visibility.</span>
-          <span className="block">Designed for Growth.</span>
+          Digital Marketing Agency for Visibility and Business Growth
         </h1>
 
         <p className="mb-6 max-w-2xl text-sm font-light leading-relaxed text-gray-700 sm:mb-8 sm:text-lg md:text-xl">
-          We help businesses strengthen their digital presence, reach the right
-          audiences, turn interest into meaningful action, and build a stronger
-          foundation for sustainable growth.
+          We help businesses strengthen their online presence, reach the right
+          audiences, and turn digital marketing into meaningful business
+          opportunities.
         </p>
 
         <div className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4">
