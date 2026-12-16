@@ -73,7 +73,7 @@ export default function ArticleImage({
           sizes={sizes}
           priority={priority}
           className="object-cover"
-          quality={85}
+          quality={75}
           onError={() => setHasError(true)}
           {...(!priority && { loading: "lazy" })}
         />
