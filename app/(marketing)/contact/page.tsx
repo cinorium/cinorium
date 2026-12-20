@@ -55,7 +55,7 @@ function InstagramIcon({ className = "w-5 h-5" }: { className?: string }) {
 }
 
 const whatsappUrl =
-  "https://wa.me/923212481412?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20digital%20marketing%20or%20website%20project.";
+  "https://wa.me/923172149342?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20digital%20marketing%20or%20website%20project.";
 
 const jsonLd = {
   "@context": "https://schema.org",

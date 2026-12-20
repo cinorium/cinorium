@@ -37,6 +37,13 @@ export default function robots(): MetadataRoute.Robots {
     };
   }
 
+  const disallowedPaths = [
+    "/api/",          // Server-side API endpoints
+    "/admin/",        // Private admin portal
+    "/shadi-admin/",  // Private Smart Digital Invitations admin portal
+    "/preview/",      // Internal design system specimen & drafts
+  ];
+
   // ── Production: granular per-bot rules ──────────────────────────────────────
   return {
     rules: [
@@ -44,11 +51,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: [
-          "/api/",          // Server-side API endpoints
-          "/admin/",        // Private admin portal
-          "/preview/",      // Internal design system specimen & drafts
-        ],
+        disallow: disallowedPaths,
       },
 
       // ── AI crawlers — explicitly allowed for indexable content ────────────
@@ -57,27 +60,27 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "GPTBot",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/preview/"],
+        disallow: disallowedPaths,
       },
       {
         userAgent: "Claude-Web",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/preview/"],
+        disallow: disallowedPaths,
       },
       {
         userAgent: "Google-Extended",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/preview/"],
+        disallow: disallowedPaths,
       },
       {
         userAgent: "Bytespider",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/preview/"],
+        disallow: disallowedPaths,
       },
       {
         userAgent: "PerplexityBot",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/preview/"],
+        disallow: disallowedPaths,
       },
 
       // ── Paid SEO crawlers — disallowed to save crawl budget ───────────────

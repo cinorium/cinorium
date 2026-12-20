@@ -224,6 +224,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/manahil"
+                  className="hover:text-white transition-colors"
+                >
+                  Manahil
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className="hover:text-white transition-colors"
                 >

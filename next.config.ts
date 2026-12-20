@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ["192.168.1.45"],
   experimental: {
     optimizePackageImports: [
       "lucide-react",
@@ -52,6 +53,17 @@ const nextConfig: NextConfig = {
         source: "/services/seo",
         destination: "/seo-services",
         permanent: true,
+      },
+      // Permanent 301 redirects for legacy /shadi product routes
+      {
+        source: "/shadi",
+        destination: "/manahil/digital-wedding-invitations",
+        statusCode: 301,
+      },
+      {
+        source: "/shadi/:slug",
+        destination: "/manahil/digital-wedding-invitations/:slug",
+        statusCode: 301,
       },
     ];
   },

@@ -186,6 +186,16 @@ export const staticRoutes: StaticRoute[] = [
     priority: 0.7,
   },
   {
+    path: "/manahil",
+    changeFrequency: "monthly",
+    priority: 0.75,
+  },
+  {
+    path: "/manahil/digital-wedding-invitations",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
     path: "/contact",
     changeFrequency: "yearly",
     priority: 0.7,
