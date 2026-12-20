@@ -514,12 +514,12 @@ export default function ReturnPolicyPage() {
               <p>
                 <strong className="text-gray-900">WhatsApp:</strong>{" "}
                 <a
-                  href="https://wa.me/923212481412"
+                  href="https://wa.me/923172149342"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold underline hover:text-amber-800"
                 >
-                  +92 321 2481412
+                  +92 317 2149342
                 </a>
               </p>
             </div>

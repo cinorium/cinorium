@@ -3,7 +3,7 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 
 export default function CtaSection() {
   const whatsappUrl =
-    "https://wa.me/923212481412?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20website%20or%20marketing%20project.";
+    "https://wa.me/923172149342?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20website%20or%20marketing%20project.";
 
   return (
     <section

@@ -9,6 +9,7 @@ import {
   Layers,
   UserRound,
   BookOpen,
+  Sparkles,
   Mail,
 } from "lucide-react";
 
@@ -38,6 +39,7 @@ const mobileLinks = [
   { name: "Services", href: "/services", icon: Layers },
   { name: "About", href: "/about", icon: UserRound },
   { name: "Journal", href: "/journal", icon: BookOpen },
+  { name: "Manahil", href: "/manahil", icon: Sparkles },
   { name: "Contact", href: "/contact", icon: Mail },
 ];
 
@@ -231,6 +233,18 @@ export default function Header() {
             >
               Journal
             </Link>
+
+            {/* Manahil Products */}
+            <Link
+              href="/manahil"
+              className={`transition-colors duration-200 ${
+                isActive("/manahil")
+                  ? "font-semibold text-[#ffb703]"
+                  : "text-gray-300 hover:text-white"
+              }`}
+            >
+              Manahil
+            </Link>
           </nav>
 
           {/* Desktop CTA */}
@@ -255,7 +269,7 @@ export default function Header() {
         aria-label="Mobile navigation"
         className="fixed inset-x-0 bottom-0 z-50 border-t border-gray-700/70 bg-[#0b131e] pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_25px_rgba(0,0,0,0.12)] md:hidden"
       >
-        <div className="mx-auto grid min-h-[64px] max-w-lg grid-cols-5">
+        <div className="mx-auto grid min-h-[64px] max-w-lg grid-cols-6">
           {mobileLinks.map((item) => {
             const Icon = item.icon;
             const active = isActive(item.href);
