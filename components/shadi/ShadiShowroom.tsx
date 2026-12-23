@@ -131,8 +131,8 @@ export default function ShadiShowroom({
   const [mobileTier, setMobileTier] = useState<TierKey>("classic");
   const [expandedTier, setExpandedTier] = useState<TierKey | null>(null);
   const [showOrderModal, setShowOrderModal] = useState(false);
-  const [classicTheme, setClassicTheme] = useState<string>("royal-gold");
-  const [sigPaletteId, setSigPaletteId] = useState<string>("midnight-gold");
+  const [classicTheme, setClassicTheme] = useState<string>("floral");
+  const [sigPaletteId, setSigPaletteId] = useState<string>("ivory-sage");
   const [sigFont, setSigFont] = useState<"serif" | "sans">("serif");
 
   useEffect(() => {
