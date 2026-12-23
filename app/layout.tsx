@@ -1,3 +1,4 @@
+
 import type { Metadata, Viewport } from "next";
 import { Figtree, Sora, Modak } from "next/font/google";
 import Script from "next/script";
@@ -8,6 +9,9 @@ import { cn } from "@/lib/utils";
 
 const siteUrl = "https://www.cinorium.com";
 const siteName = "Cinorium";
+
+const GTM_ID = "GTM-M2DJJ4S3";
+
 const GA_MEASUREMENT_ID =
   process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ||
   process.env.NEXT_PUBLIC_GA_ID ||
@@ -93,7 +97,23 @@ export default function RootLayout({
       )}
     >
       <body className="min-h-screen font-sans antialiased">
-        {/* Skip to Main Content Link for Keyboard Accessibility (WCAG 2.4.1) */}
+
+        {/* Google Tag Manager */}
+        <Script
+          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
+          strategy="beforeInteractive"
+        />
+
+        <Script id="google-tag-manager-init" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
+        {/* End Google Tag Manager */}
+
+        {/* Skip to Main Content Link for Keyboard Accessibility */}
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#ffb703] focus:text-[#0b131e] focus:rounded-full focus:font-semibold focus:shadow-xl focus:outline-none"
@@ -108,7 +128,7 @@ export default function RootLayout({
         {/* <SpeedInsights /> */}
         {/* <Analytics /> */}
 
-        {/* Google Analytics 4 */}
+        {/* Existing Google Analytics 4 — temporarily retained */}
         {GA_MEASUREMENT_ID && (
           <>
             <Script
