@@ -40,14 +40,14 @@ import PaidFaq from "./PaidFaq";
 import { paidFaqs } from "./paid-faq-data";
 
 export const metadata: Metadata = {
-  title: "Paid Advertising & Customer Acquisition",
+  title: "Google Ads & Paid Advertising Services",
   description:
     "Strategic paid advertising and customer acquisition to help businesses reach relevant audiences, improve campaign performance and support measurable growth.",
   alternates: {
     canonical: "/paid-advertising",
   },
   openGraph: {
-    title: "Paid Advertising & Customer Acquisition | Cinorium",
+    title: "Google Ads & Paid Advertising Services | Cinorium",
     description:
       "Strategic paid advertising and customer acquisition to help businesses reach relevant audiences, improve campaign performance and support measurable growth.",
     url: "https://www.cinorium.com/paid-advertising",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Paid Advertising & Customer Acquisition | Cinorium",
+    title: "Google Ads & Paid Advertising Services | Cinorium",
     description:
       "Strategic paid advertising and customer acquisition to help businesses reach relevant audiences, improve campaign performance and support measurable growth.",
   },
@@ -416,7 +416,7 @@ const integratedMarketingPillars = [
     linkText: "Explore Web Engineering",
     role: "Engineers Landing Pages",
     description:
-      "Fast, conversion-focused website architecture ensures advertising traffic lands on pages engineered for sub-second speeds and high conversion rates.",
+      "Fast, conversion-focused website architecture ensures advertising traffic lands on pages built to load quickly and make the next step clear.",
   },
   {
     icon: Mail,
@@ -845,7 +845,7 @@ export default function PaidAdvertisingPage() {
               id="journey-heading"
               className="font-heading text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 tracking-tight leading-tight mb-3"
             >
-              A click only Valuable When the Next Step Makes Sense.
+              A Click Is Only Valuable When the Next Step Makes Sense.
             </h2>
             <p className="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
               Advertising performance depends on more than the advertisement

@@ -124,8 +124,8 @@ export default function ContactPage() {
             Whether you need to capture qualified search demand, eliminate speed
             roadblocks on your website, or architect a full-funnel digital
             marketing strategy, tell us about your goals. You will speak
-            directly with our senior strategy team to evaluate concrete,
-            practical next steps.
+            directly with our founder to work out concrete, practical next
+            steps.
           </p>
         </div>
       </section>

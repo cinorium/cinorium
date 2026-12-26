@@ -487,7 +487,7 @@ export default function ShadiShowroom({
           </Link>
           <div className="h-px w-full bg-white/15" aria-hidden="true" />
           <a
-            href="https://cinorium.com"
+            href="https://www.cinorium.com"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-xl px-3 py-2 text-center text-[11px] font-medium text-[#d4c49c] transition-colors hover:bg-white/10 hover:text-[#fbf3d5]"
@@ -601,7 +601,7 @@ export default function ShadiShowroom({
           />
 
           <a
-            href="https://cinorium.com"
+            href="https://www.cinorium.com"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Cinorium website"

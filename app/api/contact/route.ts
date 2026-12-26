@@ -127,6 +127,7 @@ export async function POST(req: NextRequest) {
     const {
       name,
       email,
+      phone,
       service,
       message,
       companyOrWebsite,
@@ -233,6 +234,19 @@ export async function POST(req: NextRequest) {
         ? preferredContact.trim()
         : "Email";
 
+    const cleanPhone = typeof phone === "string" ? phone.trim() : "";
+
+    if (cleanPhone && !/^\+?[0-9\s()-]{7,25}$/.test(cleanPhone)) {
+      return errorResponse("Please enter a valid phone number.", 400);
+    }
+
+    if (safeContactMethod !== "Email" && !cleanPhone) {
+      return errorResponse(
+        "Please add a phone or WhatsApp number so we can reach you.",
+        400,
+      );
+    }
+
     const cleanName = name.trim();
     const cleanService = service.trim();
     const cleanMessage = message.trim();
@@ -274,6 +288,7 @@ New Project Enquiry — Cinorium
 
 Full Name:        ${cleanName}
 Email Address:    ${cleanEmail}
+Phone/WhatsApp:   ${cleanPhone || "Not provided"}
 Service:          ${cleanService}
 Company/Website:  ${safeCompany || "Not provided"}
 Budget Range:     ${safeBudget}
@@ -397,6 +412,11 @@ ${cleanMessage}
                 ${escapeHtml(cleanEmail)}
               </a>
             </td>
+          </tr>
+
+          <tr>
+            <td class="label">Phone / WhatsApp</td>
+            <td class="value">${escapeHtml(cleanPhone || "Not provided")}</td>
           </tr>
 
           <tr>

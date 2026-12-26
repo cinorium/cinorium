@@ -93,6 +93,9 @@ export default function Footer() {
               turn web traffic into predictable revenue. Web development and
               technical SEO serve as our supporting engineering foundation.
             </p>
+            <p className="text-xs text-gray-400 font-light">
+              Based in Karachi, Pakistan. Working with clients remotely.
+            </p>
 
             {/* Social Icons */}
             <div className="flex items-center gap-3 pt-2 text-gray-400">

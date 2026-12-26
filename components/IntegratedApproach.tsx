@@ -44,8 +44,17 @@ const solutions = [
     title: "E-commerce & Growth Systems",
     description:
       "Improve how customers discover, evaluate, and purchase your products. We focus on e-commerce growth, conversion optimization, performance measurement, retention, and customer loyalty.",
-    href: "",
+    href: "/services#email-ecommerce-growth",
     cta: "Explore E-commerce Growth",
+  },
+  {
+    num: "05",
+    tier: "Paid Acquisition",
+    title: "Paid Advertising & Customer Acquisition",
+    description:
+      "Reach relevant buyers with Google and social ads. We plan targeting, landing pages, and conversion tracking so you can see what your budget produces.",
+    href: "/paid-advertising",
+    cta: "Explore Paid Advertising",
   },
 ];
 
@@ -78,7 +87,7 @@ export default function IntegratedApproach() {
             <Card
               key={item.num}
               variant="tactile"
-              className="grid h-full grid-rows-[auto_1fr] p-7 sm:p-8"
+              className="grid h-full grid-rows-[auto_1fr] p-7 sm:p-8 md:last:col-span-2"
             >
               <CardHeader className="grid grid-rows-[auto_minmax(2rem,auto)] gap-y-2 p-0 pb-2">
                 <div className="flex min-h-10 items-center justify-between gap-3">

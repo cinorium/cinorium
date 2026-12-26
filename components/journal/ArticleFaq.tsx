@@ -69,11 +69,13 @@ export function FaqItem({
         </span>
       </button>
 
-      {isOpen && (
-        <div className="border-t border-gray-100 px-6 pb-6 pt-4 text-sm leading-relaxed text-gray-600 sm:px-7 sm:pb-7 sm:text-base font-light">
-          {children}
-        </div>
-      )}
+      {/* Always rendered so answers are present in the HTML */}
+      <div
+        hidden={!isOpen}
+        className="border-t border-gray-100 px-6 pb-6 pt-4 text-sm leading-relaxed text-gray-600 sm:px-7 sm:pb-7 sm:text-base font-light"
+      >
+        {children}
+      </div>
     </div>
   );
 }

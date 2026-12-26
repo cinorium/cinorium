@@ -70,7 +70,7 @@ Cinorium is based in **Karachi, Pakistan** and operates remotely without implyin
 
 ## Important Pages
 
-- [Homepage](https://www.cinorium.com): Agency overview, integrated capabilities, six-stage methodology, technical foundations (including the Clothing Nexus Next.js product catalogue development showcase), and latest insights.
+- [Homepage](https://www.cinorium.com): Agency overview, integrated capabilities, six-stage methodology, technical foundations, and latest insights.
 - [About Cinorium](https://www.cinorium.com/about): Agency philosophy, founder-led accountability, connected capabilities, and working approach.
 - [The Growth & Tech Vault (Journal)](https://www.cinorium.com/journal): Educational guides and technical investigations on marketing strategy, SEO, web architecture, and business growth.
 - [Contact Cinorium](https://www.cinorium.com/contact): Direct enquiry form and consultation channels (email, WhatsApp, LinkedIn, Instagram).

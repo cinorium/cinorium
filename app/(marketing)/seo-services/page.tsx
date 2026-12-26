@@ -300,7 +300,7 @@ export default function SeoServicesPage() {
             id="seo-hero-heading"
             className="mb-6 font-heading text-3xl font-bold tracking-tight leading-[1.1] text-gray-900 sm:text-4xl md:text-5xl lg:text-6xl max-w-4xl"
           >
-            Connect with Prospective Customers at the Moment of High Intent.
+            SEO Services That Bring the Right Searches to Your Business.
           </h1>
 
           <p className="mb-8 max-w-3xl text-base leading-relaxed text-gray-700 sm:text-lg font-light">

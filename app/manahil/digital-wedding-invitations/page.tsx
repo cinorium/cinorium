@@ -8,7 +8,7 @@ import ShadiShowroom from "@/components/shadi/ShadiShowroom";
 import ShadiOrderForm from "@/components/shadi/ShadiOrderForm";
 
 export const metadata: Metadata = {
-  title: "Digital Wedding Invitations | Manahil by Cinorium",
+  title: { absolute: "Digital Wedding Invitations | Manahil by Cinorium" },
   description:
     "Explore Essential, Classic, and Signature interactive Digital Wedding Invitations shared via WhatsApp. Preview Royal Gold, Minimal, Floral, and custom designs.",
   alternates: {

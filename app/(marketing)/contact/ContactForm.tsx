@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 interface FormState {
   name: string;
   email: string;
+  phone: string;
   service: string;
   companyOrWebsite: string;
   budget: string;
@@ -21,6 +22,7 @@ interface FormState {
 const initialFormState: FormState = {
   name: "",
   email: "",
+  phone: "",
   service: "Digital Marketing Strategy",
   companyOrWebsite: "",
   budget: "Not decided yet",
@@ -75,6 +77,7 @@ export default function ContactForm() {
         ...formData,
         name: formData.name.trim(),
         email: formData.email.trim(),
+        phone: formData.phone.trim(),
         companyOrWebsite: formData.companyOrWebsite.trim(),
         message: formData.message.trim(),
       };
@@ -212,7 +215,7 @@ export default function ContactForm() {
                 htmlFor="email"
                 className="text-sm font-semibold text-[#0b131e]"
               >
-                Work Email <span className="text-[#ffb703]">*</span>
+                Email <span className="text-[#ffb703]">*</span>
               </label>
 
               <Input
@@ -223,7 +226,7 @@ export default function ContactForm() {
                 maxLength={150}
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="name@company.com"
+                placeholder="you@example.com"
                 autoComplete="email"
               />
             </div>
@@ -329,6 +332,36 @@ export default function ContactForm() {
                 <option value="Phone Call">Phone Call</option>
               </select>
             </div>
+          </div>
+
+          {/* Phone / WhatsApp */}
+          <div className="flex flex-col gap-2">
+            <label
+              htmlFor="phone"
+              className="text-sm font-semibold text-[#0b131e]"
+            >
+              Phone or WhatsApp Number{" "}
+              {formData.preferredContact === "Email" ? (
+                <span className="text-xs font-normal text-gray-500">
+                  (Optional)
+                </span>
+              ) : (
+                <span className="text-[#ffb703]">*</span>
+              )}
+            </label>
+
+            <Input
+              type="tel"
+              id="phone"
+              name="phone"
+              required={formData.preferredContact !== "Email"}
+              minLength={7}
+              maxLength={25}
+              value={formData.phone}
+              onChange={handleChange}
+              placeholder="e.g. +92 300 1234567"
+              autoComplete="tel"
+            />
           </div>
 
           {/* Project Details */}

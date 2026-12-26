@@ -676,7 +676,7 @@ export default function InvitationRenderer({
                 </Link>{" "}
                 by{" "}
                 <a
-                  href="https://cinorium.com"
+                  href="https://www.cinorium.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold uppercase tracking-wider underline underline-offset-4 transition-opacity hover:opacity-80"

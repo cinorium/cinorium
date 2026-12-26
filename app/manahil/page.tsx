@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, HeartHandshake } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Manahil — Digital Products by Cinorium",
+  title: { absolute: "Manahil — Digital Products by Cinorium" },
   description:
     "Explore Manahil, a family of thoughtfully crafted digital products by Cinorium, starting with Digital Wedding Invitations.",
   alternates: {
